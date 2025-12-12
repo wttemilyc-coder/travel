@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>北海道冰雪之旅 Web App</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+
+    <style>
+        /* 日系極簡 / 北海道冰雪風格 */
+        body { 
+            font-family: 'Inter', 'Noto Sans TC', sans-serif; 
+            background-color: #F8FAFC; /* 淺灰色底色延伸 */
+            -webkit-tap-highlight-color: transparent; 
+        }
+        /* 隱藏滾動條 */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        /* 模擬 App 容器 */
+        .app-container { 
+            max-width: 480px; 
+            margin: 0 auto; 
+            min-height: 100vh; 
+            background-color: #ffffff; 
+            box-shadow: 0 0 50px rgba(0,0,0,0.1); 
+            position: relative; 
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* 圓弧銜接效果的容器 */
+        .header-bg {
+            background-color: #D6E8F3; /* 配合圖片底色的淡藍色 */
+        }
+        .arc-spacer {
+            background-color: #D6E8F3; /* 頁首圖片背景延伸色 */
+        }
+        .arc-top {
+            /* 圓弧區塊 - 頁首圖片與白底圓弧銜接 */
+            background-color: #ffffff;
+            border-top-left-radius: 4rem; /* 大圓弧 */
+            border-top-right-radius: 4rem;
+            margin-top: -3rem; /* 負邊距將
